@@ -1,4 +1,4 @@
-let studentname = "bindhu"
-let age = 80
-console.log(typeof studentname)
-console.log(typeof age)
+let mark = 75
+console.log("Marks: ",mark);
+let marks = 90
+console.log("Marks: ",marks);
